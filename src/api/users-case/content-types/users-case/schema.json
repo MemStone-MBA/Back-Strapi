@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "users_cases",
+  "info": {
+    "singularName": "users-case",
+    "pluralName": "users-cases",
+    "displayName": "users-case"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "idUser": {
+      "type": "string"
+    },
+    "idCase": {
+      "type": "string"
+    }
+  }
+}

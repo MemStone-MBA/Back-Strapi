@@ -9,20 +9,16 @@
     "build": "strapi build",
     "strapi": "strapi"
   },
-  "devDependencies": {},
   "dependencies": {
-    "@strapi/strapi": "^4.1.5",
-    "peer": "^0.6.1",
-    "strapi": "^3.6.9",
-    "strapi-admin": "^3.6.8",
-    "strapi-cli": "^2.0.0",
-    "strapi-connector-mongoose": "^3.6.8",
-    "strapi-plugin-content-manager": "^3.6.8",
-    "strapi-plugin-content-type-builder": "^3.6.8",
-    "strapi-plugin-email": "^3.6.8",
-    "strapi-plugin-upload": "^3.6.8",
-    "strapi-plugin-users-permissions": "^3.6.8",
-    "strapi-utils": "^3.6.8"
+    "@strapi/plugin-i18n": "4.26.1",
+    "@strapi/plugin-users-permissions": "4.26.1",
+    "@strapi/strapi": "4.26.1",
+    "better-sqlite3": "9.4.3",
+    "pg": "^8.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^5.3.4",
+    "styled-components": "^5.3.11"
   },
   "author": {
     "name": "A Strapi developer"
@@ -31,7 +27,7 @@
     "uuid": "45f8c425-5576-421f-9b1c-840ddfdc9202"
   },
   "engines": {
-    "node": ">=10.0.0",
+    "node": ">=18.0.0 <=20.x.x",
     "npm": ">=6.0.0"
   },
   "license": "MIT"

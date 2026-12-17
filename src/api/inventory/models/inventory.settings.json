@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "inventories",
+  "info": {
+    "name": "Inventory"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "idUser": {
+      "type": "string"
+    },
+    "idCard": {
+      "type": "string"
+    }
+  }
+}

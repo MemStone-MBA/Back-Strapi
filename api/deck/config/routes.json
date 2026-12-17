@@ -2,7 +2,7 @@
   "routes": [
     {
       "method": "GET",
-      "path": "/deck",
+      "path": "/decks",
       "handler": "deck.find",
       "config": {
         "policies": []
@@ -10,7 +10,7 @@
     },
     {
       "method": "GET",
-      "path": "/deck/count",
+      "path": "/decks/count",
       "handler": "deck.count",
       "config": {
         "policies": []
@@ -18,7 +18,7 @@
     },
     {
       "method": "GET",
-      "path": "/deck/user/:userId",
+      "path": "/decks/user/:userId",
       "handler": "deck.findUserDeck",
       "config": {
         "policies": []
@@ -26,7 +26,7 @@
     },
     {
       "method": "GET",
-      "path": "/deck/:id",
+      "path": "/decks/:id",
       "handler": "deck.findOne",
       "config": {
         "policies": []
@@ -35,7 +35,7 @@
 
     {
       "method": "POST",
-      "path": "/deck",
+      "path": "/decks",
       "handler": "deck.create",
       "config": {
         "policies": []
@@ -43,7 +43,7 @@
     },
     {
       "method": "PUT",
-      "path": "/deck/:id",
+      "path": "/decks/:id",
       "handler": "deck.update",
       "config": {
         "policies": []
@@ -51,7 +51,7 @@
     },
     {
       "method": "DELETE",
-      "path": "/deck/:id",
+      "path": "/decks/:id",
       "handler": "deck.delete",
       "config": {
         "policies": []

@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "test2026s",
+  "info": {
+    "singularName": "test2026",
+    "pluralName": "test2026s",
+    "displayName": "test2026"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  }
+}

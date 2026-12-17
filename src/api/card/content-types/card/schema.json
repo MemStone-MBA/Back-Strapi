@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cards",
+  "info": {
+    "singularName": "card",
+    "pluralName": "cards",
+    "displayName": "card"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "life": {
+      "type": "integer"
+    },
+    "damage": {
+      "type": "integer"
+    },
+    "drop_rate": {
+      "type": "float"
+    },
+    "path": {
+      "type": "string"
+    },
+    "cost": {
+      "type": "integer"
+    },
+    "rarety": {
+      "type": "string",
+      "default": "commun"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "users_friends",
+  "info": {
+    "singularName": "users-friend",
+    "pluralName": "users-friends",
+    "displayName": "users-friend"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "userFriendId1": {
+      "type": "string"
+    },
+    "userFriendId2": {
+      "type": "string"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "routes": [
     {
       "method": "GET",
-      "path": "/inventory",
+      "path": "/inventories",
       "handler": "inventory.find",
       "config": {
         "policies": []
@@ -10,7 +10,7 @@
     },
     {
       "method": "GET",
-      "path": "/inventory/count",
+      "path": "/inventories/count",
       "handler": "inventory.count",
       "config": {
         "policies": []
@@ -18,7 +18,7 @@
     },
     {
       "method": "GET",
-      "path": "/inventory/:id",
+      "path": "/inventories/:id",
       "handler": "inventory.findOne",
       "config": {
         "policies": []
@@ -26,7 +26,7 @@
     },
     {
       "method": "GET",
-      "path": "/inventory/user/:userId",
+      "path": "/inventories/user/:userId",
       "handler": "inventory.findUserCard",
       "config": {
         "policies": []
@@ -34,7 +34,7 @@
     },
     {
       "method": "POST",
-      "path": "/inventory",
+      "path": "/inventories",
       "handler": "inventory.create",
       "config": {
         "policies": []
@@ -42,7 +42,7 @@
     },
     {
       "method": "PUT",
-      "path": "/inventory/:id",
+      "path": "/inventories/:id",
       "handler": "inventory.update",
       "config": {
         "policies": []
@@ -50,7 +50,7 @@
     },
     {
       "method": "DELETE",
-      "path": "/inventory/:id",
+      "path": "/inventories/:id",
       "handler": "inventory.delete",
       "config": {
         "policies": []

@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "deck",
+  "info": {
+    "name": "Deck"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "idUser": {
+      "type": "string"
+    },
+    "listCards": {
+      "type": "json"
+    }
+  }
+}

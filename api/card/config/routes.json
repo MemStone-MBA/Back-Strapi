@@ -2,7 +2,7 @@
   "routes": [
     {
       "method": "GET",
-      "path": "/card",
+      "path": "/cards",
       "handler": "card.find",
       "config": {
         "policies": []
@@ -10,7 +10,7 @@
     },
     {
       "method": "GET",
-      "path": "/card/count",
+      "path": "/cards/count",
       "handler": "card.count",
       "config": {
         "policies": []
@@ -18,7 +18,7 @@
     },
     {
       "method": "GET",
-      "path": "/card/:id",
+      "path": "/cards/:id",
       "handler": "card.findOne",
       "config": {
         "policies": []
@@ -26,7 +26,7 @@
     },
     {
       "method": "POST",
-      "path": "/card",
+      "path": "/cards",
       "handler": "card.create",
       "config": {
         "policies": []
@@ -34,7 +34,7 @@
     },
     {
       "method": "PUT",
-      "path": "/card/:id",
+      "path": "/cards/:id",
       "handler": "card.update",
       "config": {
         "policies": []
@@ -42,7 +42,7 @@
     },
     {
       "method": "DELETE",
-      "path": "/card/:id",
+      "path": "/cards/:id",
       "handler": "card.delete",
       "config": {
         "policies": []
